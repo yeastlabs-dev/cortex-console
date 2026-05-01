@@ -1,0 +1,13 @@
+{
+	"$schema": "../gen/schemas/desktop-schema.json",
+	"identifier": "default",
+	"description": "Cortex Console default capability — shell, deep-link, stronghold, updater for Authentik PKCE + auto-update.",
+	"windows": ["main"],
+	"permissions": [
+		"core:default",
+		"shell:allow-open",
+		"deep-link:default",
+		"stronghold:default",
+		"updater:default"
+	]
+}
