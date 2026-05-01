@@ -1,0 +1,27 @@
+[package]
+name = "cortex-console"
+version = "0.1.0"
+description = "Cortex Console — desktop client for Cortex platform"
+authors = ["YeastLabs <ops@yeast-group.cz>"]
+license = "MIT"
+repository = "https://github.com/yeastlabs-dev/cortex-console"
+edition = "2021"
+rust-version = "1.77.2"
+
+[lib]
+name = "cortex_console_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2.6.0" }
+
+[dependencies]
+serde_json = "1.0"
+serde = { version = "1.0", features = ["derive"] }
+log = "0.4"
+tauri = { version = "2.11.0" }
+tauri-plugin-log = "2"
+tauri-plugin-deep-link = "2"
+tauri-plugin-shell = "2"
+tauri-plugin-stronghold = "2"
+tauri-plugin-updater = "2"
